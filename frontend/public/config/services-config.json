@@ -10,11 +10,6 @@
       "icon": "/icons/rag.svg",
       "color": "#764ba2"
     },
-    "openclaw": {
-      "displayName": "OpenClaw",
-      "icon": "/icons/openclaw.svg",
-      "color": "#f093fb"
-    },
     "mirofish": {
       "displayName": "MiroFish",
       "icon": "/icons/mirofish.svg",
